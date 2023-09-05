@@ -4,9 +4,8 @@
 
 ---
 
-2023-09-04 (진행 예정)
-1. svgr import
-2. 상품 상세 - ProductDetail / 상품 등록(생성 및 수정) - ProductRegister
-3. Home 폴더링의 의미? 이유?
-4. Login과 Setting은 페이지로 봐야 하는가?
-5. Register는 MyAccount 밖에 있는 이유
+2023-09-04
+1. 상품 상세 - ProductDetail / 상품 등록(생성 및 수정) - ProductRegister
+2. Home 폴더링의 의미? 이유? - 의미 없어보임, 빼자
+3. Login과 Setting은 페이지로 봐야 하는가? - 단순 컴포넌트라고 보기에도 무리가 있음, 묶자
+4. Register는 MyAccount 밖에 있는 이유 - 네비게이션바가 달라짐, 라우트 단위가 다름, 빼자
