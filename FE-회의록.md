@@ -29,7 +29,7 @@
 
 6주차 작업 예정
   1. 상품 등록 페이지 리팩토링(상태 관리 라이브러리 사용 및 상태 분리)
-  2. 상품 등록 페이지 selectedId 객체로 관리 (address에 포함시키기)
+  2. 상품 등록 페이지 스타일드 컴포넌트 병합 [링크](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/pull/53#discussion_r1318672284)
   3. 등록 페이지 place holder 구분 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1320725490)
   4. 에러 의미 규정 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1320723203)
   5. form 데이터 관리 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1320725839)
