@@ -25,6 +25,7 @@
 작업 완료
   1. 폼 데이터 빈 배열일 경우 빈 배열로 보내기
   2. getRandomCategories 로직 수정
+
 6주차 작업 예정
   1. 상품 등록 페이지 리팩토링(상태 관리 라이브러리 사용 및 상태 분리)
   2. 등록 페이지 place holder 구분 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1320725490)
