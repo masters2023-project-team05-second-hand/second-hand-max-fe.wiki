@@ -21,12 +21,16 @@
 2023-09-11
 
 토코
-- 작업 완료: 
+
+작업 완료
   1. 폼 데이터 빈 배열일 경우 빈 배열로 보내기
   2. getRandomCategories 로직 수정
-- 6주차 작업 예정: 
+6주차 작업 예정
   1. 상품 등록 페이지 리팩토링(상태 관리 라이브러리 사용 및 상태 분리)
   2. 등록 페이지 place holder 구분 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1320725490)
   3. 등록 페이지 content 의도 알 수 없는 코드 주석 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1319611863)
   4. 에러 의미 규정 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1320723203)
   5. form 데이터 관리 [링크](https://github.com/codesquad-members-2023/second-hand-max/pull/47#discussion_r1320725839)
+
+---
+
