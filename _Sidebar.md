@@ -1,4 +1,5 @@
 # 그라운드 룰
+- [Team Notion](https://flash-watcher-226.notion.site/5-feat-026e339080db4436a143317521226ede)
 - [그라운드 룰](https://flash-watcher-226.notion.site/116d30336b824fc9bfa6f49e9a4c2998)
 - [데일리 스크럼](https://flash-watcher-226.notion.site/ca17b63305eb4b25a92abe9cab1aa1ee)
 - [주차별 마일스톤](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/milestones?state=closed)
