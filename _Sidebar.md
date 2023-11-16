@@ -19,6 +19,7 @@
 
 # 기획/디자인
 - [프로젝트 초기 설계 Figma](https://www.figma.com/file/7Uv5DBeq7JKfff9nfDziRH/%EA%B0%80%EC%A7%80?type=whiteboard&node-id=0-1&t=PXoZKRdNunD7qlB0-0)
+- [DEMO](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/wiki/DEMO)
 
 # API DOCS
 - [포스트맨 API 명세서](https://documenter.getpostman.com/view/28185148/2s9Y5TzkFu)
