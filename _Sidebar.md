@@ -9,16 +9,16 @@
 - [Git 전략](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/wiki/Git-%EC%A0%84%EB%9E%B5)
 
 # 기술 회고
-- [📌 Toast 메시지 상태 관리를 위한 컴포넌트와 훅 구현하기]()
-- [📌 판매자와 구매자 간 실시간 채팅 기능 구현]()
+- [Toast 메시지 상태 관리를 위한 컴포넌트와 훅 구현하기]()
+- [판매자와 구매자 간 실시간 채팅 기능 구현]()
 
 # 코드 리뷰 PR
-- [📌 1주차: 컴포넌트 구조 설계, 디자인 시스템 구축, 공통 컴포넌트 작업](https://github.com/codesquad-members-2023/second-hand-max/pull/12)
-- [📌 2주차: 회원가입, 로그인, 인증](https://github.com/codesquad-members-2023/second-hand-max/pull/32)
-- [📌 3주차: 새로운 상품 등록/기존 상품 수정, 동네 전체 목록 조회 & 내 동네 수정 기능, 카테고리 페이지](https://github.com/codesquad-members-2023/second-hand-max/pull/47)
-- [📌 4주차: 중고 상품 전체 목록, 상품 상세 화면, 판매 내역, 유저 관심 상품](https://github.com/codesquad-members-2023/second-hand-max/pull/61)
-- [📌 5주차: 동네 검색, 채팅 UI, 리팩토링](https://github.com/codesquad-members-2023/second-hand-max/pull/91)
-- [📌 6주차: 실시간 채팅 기능, 상품 등록 리팩토링](https://github.com/codesquad-members-2023/second-hand-max/pull/107)
+- [[1주차] 컴포넌트 구조 설계, 디자인 시스템 구축, 공통 컴포넌트 작업](https://github.com/codesquad-members-2023/second-hand-max/pull/12)
+- [[2주차] 회원가입, 로그인, 인증](https://github.com/codesquad-members-2023/second-hand-max/pull/32)
+- [[3주차] 새로운 상품 등록/기존 상품 수정, 동네 전체 목록 조회 & 내 동네 수정 기능, 카테고리 페이지](https://github.com/codesquad-members-2023/second-hand-max/pull/47)
+- [[4주차] 중고 상품 전체 목록, 상품 상세 화면, 판매 내역, 유저 관심 상품](https://github.com/codesquad-members-2023/second-hand-max/pull/61)
+- [[5주차] 동네 검색, 채팅 UI, 리팩토링](https://github.com/codesquad-members-2023/second-hand-max/pull/91)
+- [[6주차] 실시간 채팅 기능, 상품 등록 리팩토링](https://github.com/codesquad-members-2023/second-hand-max/pull/107)
 
 # 기획/디자인
 - [DEMO](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/wiki/DEMO)
