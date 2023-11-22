@@ -9,7 +9,7 @@
 - [Git 전략](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/wiki/Git-%EC%A0%84%EB%9E%B5)
 
 # 기술 회고
-- [Toast 메시지 상태 관리를 위한 컴포넌트와 훅 구현하기]()
+- [Toast 메시지 상태 관리를 위한 컴포넌트와 훅 구현하기](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/wiki/Toast-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%99%80-%ED%9B%85-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 - [판매자와 구매자 간 실시간 채팅 기능 구현]()
 
 # 코드 리뷰 PR
