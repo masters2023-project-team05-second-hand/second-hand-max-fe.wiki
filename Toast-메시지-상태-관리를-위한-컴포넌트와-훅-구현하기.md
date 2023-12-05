@@ -4,10 +4,8 @@
 ## 해결 과정
 - Toast 메시지 상태 관리를 위한 Store, Toast/Toaster 컴포넌트 및 useToast hook을 직접 구현
 
-### Toaster Store
-- [🔗 Code Link](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/blob/dev/fe/src/store/toaster.ts)
+### Toaster Store [🔗 Code Link](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/blob/dev/fe/src/store/toaster.ts)
 
-### Toaster, Toast Component
-- [🔗 Code Link](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/blob/dev/fe/src/components/common/Toaster.tsx)
+### Toaster, Toast Component [🔗 Code Link](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/blob/dev/fe/src/components/common/Toaster.tsx)
 
 ## 핵심 트러블 슈팅
