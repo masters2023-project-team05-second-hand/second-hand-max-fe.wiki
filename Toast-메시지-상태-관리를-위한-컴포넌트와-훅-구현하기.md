@@ -136,6 +136,9 @@ export const useToast = () => {
 
 - 컴포넌트 라이프사이클에 따라 FadeIn, FadeOut keyframes를 추가
 
+<details>
+<summary>📌 Code</summary>
+
 ```ts
 const TOAST_DURATION = 3000;
 const ANIMATION_DURATION = 1000;
@@ -173,3 +176,5 @@ const StyledToast = styled.div<{
     ${ANIMATION_DURATION}ms ease-in-out;
 `;
 ```
+
+</details>
