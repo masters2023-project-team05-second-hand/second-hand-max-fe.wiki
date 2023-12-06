@@ -7,7 +7,7 @@
 ### Toaster Store
 
 <details>
-<summary>Code</summary>
+<summary>📌 Code</summary>
 
 > [🔗 Code Link](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/blob/dev/fe/src/store/toaster.ts)
 
@@ -40,7 +40,7 @@ export const useToasterAtom = atom(
 ### Toaster, Toast Component
 
 <details>
-<summary>Code</summary>
+<summary>📌 Code</summary>
 
 > [🔗 Code Link](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/blob/dev/fe/src/components/common/Toaster.tsx)
 
@@ -104,7 +104,7 @@ function Toast({ id, type, title, message }: ToasterType) {
 ### useToast Hook 
 
 <details>
-<summary>Code</summary>
+<summary>📌 Code</summary>
 
 > [🔗 Code Link](https://github.com/masters2023-project-team05-second-hand/second-hand-max-fe/blob/dev/fe/src/hooks/useToast.tsx)
 
@@ -131,7 +131,10 @@ export const useToast = () => {
 </details>
 
 ## 핵심 트러블 슈팅
-- 컴포넌트 라이프사이클에 따라 FadeIn, FadeOut keyframes 효과를 추가하여 애니메이션 효과 구현
+
+### Toast UI Animation 효과 구현
+
+- 컴포넌트 라이프사이클에 따라 FadeIn, FadeOut keyframes를 추가
 
 ```ts
 const TOAST_DURATION = 3000;
